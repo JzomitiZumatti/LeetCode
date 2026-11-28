@@ -1201,6 +1201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/JzomitiZumatti/LeetCode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4020-elevator-requests-i](https://github.com/JzomitiZumatti/LeetCode/tree/master/4020-elevator-requests-i) |
 | [4024-nearest-available-drone](https://github.com/JzomitiZumatti/LeetCode/tree/master/4024-nearest-available-drone) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/JzomitiZumatti/LeetCode/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/JzomitiZumatti/LeetCode/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/JzomitiZumatti/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Dynamic Programming
@@ -1766,6 +1767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3941-password-strength](https://github.com/JzomitiZumatti/LeetCode/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/JzomitiZumatti/LeetCode/tree/master/3945-digit-frequency-score) |
 | [3994-find-the-least-frequent-digit](https://github.com/JzomitiZumatti/LeetCode/tree/master/3994-find-the-least-frequent-digit) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/JzomitiZumatti/LeetCode/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4053-majority-frequency-characters](https://github.com/JzomitiZumatti/LeetCode/tree/master/4053-majority-frequency-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/JzomitiZumatti/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Queue
@@ -1857,6 +1859,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3866-first-unique-even-element](https://github.com/JzomitiZumatti/LeetCode/tree/master/3866-first-unique-even-element) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/JzomitiZumatti/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3994-find-the-least-frequent-digit](https://github.com/JzomitiZumatti/LeetCode/tree/master/3994-find-the-least-frequent-digit) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/JzomitiZumatti/LeetCode/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4053-majority-frequency-characters](https://github.com/JzomitiZumatti/LeetCode/tree/master/4053-majority-frequency-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/JzomitiZumatti/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Bit Manipulation
