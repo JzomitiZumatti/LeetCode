@@ -13,6 +13,7 @@ class Solution {
             long a = prefSum[i + 1] / (i + 1);
             long b = i < nums.length - 1 ? (sum - prefSum[i + 1]) / (nums.length - (i + 1)) : 0;
             long diff = Math.abs(a - b);
+            if (diff == 0) return i;
             if (diff < min) {
                 min = diff;
                 ans = i;
