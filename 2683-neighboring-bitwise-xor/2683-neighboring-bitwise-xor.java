@@ -1,9 +1,11 @@
 class Solution {
     public boolean doesValidArrayExist(int[] derived) {
-        int counter = 0;
-        for (int d : derived) {
-            if (d == 1) counter++;
+        int ans = 0;
+        int i = 0;
+        while (i < derived.length) {
+            ans ^= derived[i];
+            i++;
         }
-        return counter % 2 == 0;
+        return ans == 0;
     }
 }
