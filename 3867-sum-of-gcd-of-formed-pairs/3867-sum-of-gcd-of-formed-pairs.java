@@ -1,21 +1,21 @@
 class Solution {
     public long gcdSum(int[] nums) {
         long ans = 0L;
-        long[] prefGCD = new long[nums.length];
+        int[] prefGCD = new int[nums.length];
         int i = 0;
-        long max = 0L;
+        int max = 0;
         while (i < nums.length) {
             int n = nums[i];
             max = Math.max(max, n);
-            prefGCD[i] = gcd(n, max);
+            prefGCD[i] = n == max ? n : gcd(n, max);
             i++;
         }
         Arrays.sort(prefGCD);
         int left = 0;
         int right = prefGCD.length - 1;
         while (left < right) {
-            long a = prefGCD[left];
-            long b = prefGCD[right];
+            int a = prefGCD[left];
+            int b = prefGCD[right];
             ans += gcd(a, b);
             left++;
             right--;
@@ -23,9 +23,9 @@ class Solution {
         return ans;
     }
 
-    private static long gcd(long a, long b) {
+    private static int gcd(int a, int b) {
         while (b != 0) {
-            long temp = a % b;
+            int temp = a % b;
             a = b;
             b = temp;
         }
